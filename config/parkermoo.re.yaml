@@ -17,6 +17,36 @@
       proxied: false
   type: CNAME
   value: parkr.github.io.
+_acme-challenge:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: parkermoo.re.backformoore.com.
+_acme-challenge.gossip:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: gossip.parkermoo.re.backformoore.com.
+_acme-challenge.irc:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: irc.parkermoo.re.backformoore.com.
+_acme-challenge.ping:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: ping.parkermoo.re.backformoore.com.
+_acme-challenge.www:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: www.parkermoo.re.backformoore.com.
 gifs:
   octodns:
     cloudflare:

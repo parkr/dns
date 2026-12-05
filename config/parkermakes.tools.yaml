@@ -19,6 +19,288 @@
       proxied: false
   type: CNAME
   value: parkermakes.tools.
+_acme-challenge:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: parkermakes.tools.backformoore.com.
+_acme-challenge.1001.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: 1001.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.actions.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: actions.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.archive.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: archive.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.auth.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: auth.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.bek.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: bek.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.books.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: books.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.cache.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: cache.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.cyflym.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: cyflym.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.elidur:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: elidur.parkermakes.tools.backformoore.com.
+_acme-challenge.feed.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: feed.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.forge.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: forge.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.ha.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: ha.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.healthz.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: healthz.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.homebox.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: homebox.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.id.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: id.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.immich.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: immich.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.jellyfin.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: jellyfin.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.jetkvm.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: jetkvm.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.jk.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: jk.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.meddwyn.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: meddwyn.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.mev.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: mev.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.monitor.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: monitor.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.mu.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: mu.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.n.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: n.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.paper.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: paper.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.pbs.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: pbs.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.po.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: po.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.proxmox.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: proxmox.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.qb.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: qb.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.radar:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: radar.parkermakes.tools.backformoore.com.
+_acme-challenge.radar-poster.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: radar-poster.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.sd.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: sd.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.search.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: search.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.sink.el:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: sink.el.parkermakes.tools.backformoore.com.
+_acme-challenge.sink.gh:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: sink.gh.parkermakes.tools.backformoore.com.
+_acme-challenge.sitemap.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: sitemap.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.skylark.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: skylark.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.sub.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: sub.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.syncthing.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: syncthing.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.tev.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: tev.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.thepod:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: thepod.parkermakes.tools.backformoore.com.
+_acme-challenge.uptime.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: uptime.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.vault:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: vault.parkermakes.tools.backformoore.com.
+_acme-challenge.visuals:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: visuals.parkermakes.tools.backformoore.com.
+_acme-challenge.visuals.ts:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: visuals.ts.parkermakes.tools.backformoore.com.
+_acme-challenge.www:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: www.parkermakes.tools.backformoore.com.
 elidur:
 - octodns:
     cloudflare:

@@ -31,6 +31,18 @@
       proxied: false
   type: CNAME
   value: parker.codes.
+_acme-challenge:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: parker.codes.backformoore.com.
+_acme-challenge.www:
+  octodns:
+    cloudflare:
+      proxied: false
+  type: CNAME
+  value: www.parker.codes.backformoore.com.
 www:
   octodns:
     cloudflare:
